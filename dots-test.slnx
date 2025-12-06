@@ -1,0 +1,11 @@
+﻿<Solution>
+  <Project Path="Atherion.Swarm.Authoring.csproj" />
+  <Project Path="Atherion.GPUAnimation.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Atherion.Editor.csproj" />
+  <Project Path="Atherion.Swarm.Systems.csproj" />
+  <Project Path="Atherion.Core.Runtime.csproj" />
+  <Project Path="Atherion.Camera.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Atherion.UI.csproj" />
+</Solution>

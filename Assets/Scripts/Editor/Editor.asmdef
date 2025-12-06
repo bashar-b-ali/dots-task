@@ -1,0 +1,23 @@
+{
+    "name": "Atherion.Editor",
+    "rootNamespace": "Atherion.Editor",
+    "references": [
+        "Atherion.Core.Runtime",
+        "Atherion.Swarm.Authoring",
+        "Atherion.Camera",
+        "Atherion.UI",
+        "Unity.Entities",
+        "Unity.Collections"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
